@@ -1,0 +1,136 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><html>
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        body {
+            /* Keep body styles for font and margin */
+            margin: 0;
+            font: normal 75% monospace;
+            /* Make sure the body takes up the full viewport height */
+            height: 100vh;
+            overflow: hidden; /* Prevent scrolling due to absolute positioning */
+            display: flex; /* Use flexbox to easily center content */
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+        }
+
+        canvas {
+            display: block;
+            vertical-align: bottom;
+        }
+
+        /* ---- particles.js container ---- */
+        #particles-js {
+            position: fixed; /* Use fixed so it covers the whole screen regardless of content */
+            width: 100%;
+            height: 100%;
+            background-color: #000000;
+            background-image: url("");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 50% 50%;
+            z-index: -1; /* Place the particles behind the content */
+        }
+
+        /* ---- New content container styling ---- */
+        .content-container {
+            /* Style the box to hold the details */
+            background-color: rgba(255, 255, 255, 0.1); /* Semi-transparent white for "half visible" */
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            padding: 50px;
+            color: #ffffff; /* White text for contrast on dark background */
+            text-align: center;
+            max-width: 400px;
+            backdrop-filter: blur(5px); /* Optional: Adds a cool blur effect to the background visible through the box */
+            -webkit-backdrop-filter: blur(5px); /* For Safari */
+            z-index: 10; /* Ensure content is above the particles */
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5); /* Optional: Subtle shadow */
+        }
+
+        .content-container h2 {
+            margin-top: 5;
+            font-size: 1.5em;
+            color: #ffffff; /* Light blue color */
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 05px;
+            margin-bottom: 20px;
+          }
+
+        .socials a {
+            color: #87ceeb;
+            text-decoration: none;
+            margin: 0 0px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        
+        .socials a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Style for the header logo/design */
+        .logo {
+          font-family: monospace;
+            font-size: 2em;
+            margin-bottom: 15px;
+            letter-spacing: 5px;
+            color: #ffa07a;
+        }
+        footer.note{
+      margin-top:30px;
+      font-size:10px;
+      color:var(--muted);
+      font-family:var(--mono);
+      color: #DBE9FA;
+    }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <div class="content-container">
+        <div class="logo">•-•</div>
+        
+        <h2>About ME<br>
+         -Repo</h2>
+        
+        <p style="font-size: 1.8em; margin: 10px 0; font-weight: bold;">It's Hrithik</p>
+        
+        <div class="details">
+            <p><u>may19</u></p>
+            <p>peacemaker</p>
+        
+
+        <p class="socials">
+            socials: <a href="https://www.facebook.com/share/173u7NVUU1/">Facebook</a> | <a href="https://www.instagram.com/lonegie.ong">Instagram</a>
+        </p>
+
+        <hr style="border-color: rgba(255, 255, 255, 0.2); margin: 05px 0;">
+
+        <h2>Key Details:</h2>
+        
+            <p>Lost</p>
+            <p>Introvert</p>
+            <p>Late Bloomer</p>
+        
+        
+               <hr style="border-color: rgba(255, 255, 255, 0.2); margin: 05px 0;">
+        <h2>Misc:</h2>
+    
+        <p class="details">Conflict-averse</p>
+        <p>Physically Strong</p>
+        <p>Mentally broken</p>
+        
+    </div>
+    
+        <footer class="note">
+     Can't even understand myself (trying to)!
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", { "particles": { "number": { "value": 64, "density": { "enable": true, "value_area": 800 } }, "color": { "value": "#ffffff" }, "shape": { "type": "circle", "stroke": { "width": 0, "color": "#000000" }, "polygon": { "nb_sides": 5 }, "image": { "src": "img/github.svg", "width": 100, "height": 100 } }, "opacity": { "value": 0.5, "random": false, "anim": { "enable": false, "speed": 1, "opacity_min": 0.1, "sync": false } }, "size": { "value": 2.5, "random": true, "anim": { "enable": false, "speed": 40, "size_min": 0.1, "sync": false } }, "line_linked": { "enable": true, "distance": 25, "color": "#ffffff", "opacity": 0.42, "width": 1 }, "move": { "enable": true, "speed": 2.5, "direction": "none", "random": true, "straight": false, "out_mode": "bounce", "bounce": false, "attract": { "enable": false, "rotateX": 600, "rotateY": 1200 } } }, "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": true, "mode": "bubble" }, "onclick": { "enable": false, "mode": "push" }, "resize": true }, "modes": { "grab": { "distance": 400, "line_linked": { "opacity": 1 } }, "bubble": { "distance": 100, "size": 5, "duration": 2, "opacity": 8, "speed": 3 }, "repulse": { "distance": 200, "duration": 0.4 }, "push": { "particles_nb": 4 }, "remove": { "particles_nb": 2 } } }, "retina_detect": true }); var count_particles, stats, update; stats = new Stats; stats.setMode(0); stats.domElement.style.position = 'absolute'; stats.domElement.style.left = '0px'; stats.domElement.style.top = '0px'; document.body.appendChild(stats.domElement); count_particles = document.querySelector('.js-count-particles'); update = function () { stats.begin(); stats.end(); if (window.pJSDom[0].pJS.particles && window.pJSDom[0].pJS.particles.array) { count_particles.innerText = window.pJSDom[0].pJS.particles.array.length; } requestAnimationFrame(update); }; requestAnimationFrame(update);;
+    </script>
+</body>
+</html>
